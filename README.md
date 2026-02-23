@@ -2,7 +2,9 @@
     <h1><code>dotfiles</code></h1>
 </div>
 
+<p align="center">
 Minimal Linux dotfiles focused on Sway workflow, clean terminal tools, and a cohesive low-noise aesthetic.
+</p>
 
 <img src="screenshots/1.png">
 
