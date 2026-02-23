@@ -1,0 +1,20 @@
+[manager]
+ratio = [2, 4, 3]
+sort_by = "alphabetical"
+sort_sensitive = false
+sort_reverse = false
+sort_dir_first = true
+show_hidden = false
+show_symlink = true
+scrolloff = 6
+
+[preview]
+wrap = "no"
+tab_size = 2
+max_width = 1000
+max_height = 1000
+
+[opener]
+edit = [
+  { run = 'nvim "$@"', block = true, for = "unix" }
+]

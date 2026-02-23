@@ -1,0 +1,7 @@
+alias ls='eza --icons --group-directories-first'
+alias ll='eza -l --icons --group-directories-first'
+alias la='eza -la --icons --group-directories-first'
+alias grep='grep --color=auto'
+alias cat='bat'
+alias lg='lazygit'
+alias lgd='lazydocker'

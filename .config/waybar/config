@@ -1,0 +1,68 @@
+{
+    "layer": "bottom",
+    "position": "top",
+    "height": 30,
+    "spacing": 0,
+    "modules-left": ["sway/workspaces", "sway/mode"],
+    "modules-center": ["custom/clock"],
+    "modules-right": ["custom/network", "cpu", "memory", "sway/language", "pulseaudio", "backlight", "tray"],
+
+    "sway/workspaces": {
+        "disable-scroll": true,
+        "format": "{icon}{name}",
+        "format-icons": {
+            "default": " ",
+            "urgent": "!",
+            "focused": "*"
+        }
+    },
+
+    "sway/mode": {
+        "format": "  {}"
+    },
+
+    "custom/clock": {
+        "format": "<span color='#252525'>[ </span>{text}<span color='#252525'> ]</span>",
+        "exec": "date +'%H:%M %A, %b %d' | awk '{print tolower($0)}'",
+        "interval": 3
+    },
+
+    "custom/network": {
+        "exec": "~/.config/waybar/network-toggle.sh",
+        "interval": 3,
+        "signal": 8,
+        "on-click": "~/.config/waybar/network-toggle.sh --toggle && pkill -RTMIN+8 waybar",
+        "tooltip": false
+    },
+
+    "cpu": {
+        "format": "<span color='#252525'> / </span><span color='#afa193'><b>cpu:</b></span><span color='#f6f1ea'> {usage}%</span>",
+        "tooltip": false
+    },
+
+    "memory": {
+        "format": "<span color='#252525'> / </span><span color='#afa193'><b>ram:</b></span><span color='#f6f1ea'> {used}GiB</span>",
+        "tooltip": false
+    },
+
+    "sway/language": {
+        "format": "<span color='#252525'> / </span><span color='#afa193'><b>key:</b></span> {short}",
+        "tooltip": false
+    },
+
+    "pulseaudio": {
+        "format": "<span color='#252525'> / </span><span color='#afa193'><b>vol:</b></span> {volume}%",
+        "format-muted": "<span color='#252525'> / </span><span color='#afa193'><b>vol:</b></span> {volume}% (m)"
+    },
+
+    "backlight": {
+        "format": "<span color='#252525'> / </span><span color='#afa193'><b>mon:</b></span> {percent}%<span color='#252525'> ]</span>",
+        "tooltip": false
+    },
+
+    "tray": {
+        "icon-size": 20,
+        "spacing": 7,
+        "tooltip": false
+    }
+}
